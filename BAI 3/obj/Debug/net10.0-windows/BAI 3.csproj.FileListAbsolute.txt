@@ -1,0 +1,17 @@
+G:\.net\BAI 3\bin\Debug\net10.0-windows\BAI 3.exe
+G:\.net\BAI 3\bin\Debug\net10.0-windows\BAI 3.deps.json
+G:\.net\BAI 3\bin\Debug\net10.0-windows\BAI 3.runtimeconfig.json
+G:\.net\BAI 3\bin\Debug\net10.0-windows\BAI 3.dll
+G:\.net\BAI 3\bin\Debug\net10.0-windows\BAI 3.pdb
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI_3.Form1.resources
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.csproj.GenerateResource.cache
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.GeneratedMSBuildEditorConfig.editorconfig
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.AssemblyInfoInputs.cache
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.AssemblyInfo.cs
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.csproj.CoreCompileInputs.cache
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.dll
+G:\.net\BAI 3\obj\Debug\net10.0-windows\refint\BAI 3.dll
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.pdb
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.genruntimeconfig.cache
+G:\.net\BAI 3\obj\Debug\net10.0-windows\ref\BAI 3.dll
+G:\.net\BAI 3\obj\Debug\net10.0-windows\BAI 3.csproj.Up2Date

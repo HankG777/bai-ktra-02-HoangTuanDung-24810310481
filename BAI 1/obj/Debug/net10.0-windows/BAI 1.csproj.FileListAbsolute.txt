@@ -1,0 +1,15 @@
+G:\.net\BAI 1\bin\Debug\net10.0-windows\BAI 1.exe
+G:\.net\BAI 1\bin\Debug\net10.0-windows\BAI 1.deps.json
+G:\.net\BAI 1\bin\Debug\net10.0-windows\BAI 1.runtimeconfig.json
+G:\.net\BAI 1\bin\Debug\net10.0-windows\BAI 1.dll
+G:\.net\BAI 1\bin\Debug\net10.0-windows\BAI 1.pdb
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.GeneratedMSBuildEditorConfig.editorconfig
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.AssemblyInfoInputs.cache
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.AssemblyInfo.cs
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.csproj.CoreCompileInputs.cache
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.dll
+G:\.net\BAI 1\obj\Debug\net10.0-windows\refint\BAI 1.dll
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.pdb
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.genruntimeconfig.cache
+G:\.net\BAI 1\obj\Debug\net10.0-windows\ref\BAI 1.dll
+G:\.net\BAI 1\obj\Debug\net10.0-windows\BAI 1.csproj.Up2Date
